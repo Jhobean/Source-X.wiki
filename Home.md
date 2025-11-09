@@ -1,1 +1,6 @@
-Welcome to the Source-X wiki!
+# Home
+
+Converted automatically from MediaWiki.
+
+## Categories
+
