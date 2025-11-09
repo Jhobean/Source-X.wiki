@@ -1,7 +1,7 @@
 # SPAWN
 
 __FORCETOC__
-Instead of setting the MORE1 property of a spawn to a single [character](Characters.md) defname, a spawn group can be used instead so that a random character is spawned. A spawn group contains a set of character defnames, with optional weights to affect their chances of spawning.
+Instead of setting the MORE1 property of a spawn to a single [[Characters]] defname, a spawn group can be used instead so that a random character is spawned. A spawn group contains a set of character defnames, with optional weights to affect their chances of spawning.
 
 
 ## Syntax
@@ -22,23 +22,21 @@ The weight parameter can be used to make a defname more likely to be selected th
 ## Properties
 The following properties are available when defining a spawn group:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [CALCMEMBERINDEX](CALCMEMBERINDEX.md) || R || Selects a defname from the spawn group at random, and returns its zero-based index.
-|-
-| [DEFNAME](DEFNAME.md) || W || Sets the spawn group's defname.
-|-
-| [ID](ID.md) *defname* *weight* || W || Adds a defname to the spawn group with the specified weight.
-|-
-| [RESOURCES](RESOURCES.md) || R || Gets a list of defnames contained in the spawn group.
-|-
-| [RESOURCES](RESOURCES.md).COUNT || R || Gets the number of defnames in the spawn group.
-|-
-| [RESOURCES](RESOURCES.md)*.n*.KEY || R || Gets the *nth* defname in the spawn group. *(1-based)*
-|-
-| [RESOURCES](RESOURCES.md)*.n*.VAL || R || Gets the weight of the *nth* defname in the spawn group. *(1-based)*
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[CALCMEMBERINDEX]] | R | Selects a defname from the spawn group at random, and returns its zero-based index. |
+| - |
+| [[DEFNAME]] | W | Sets the spawn group's defname. |
+| - |
+| [[ID]] *defname* *weight* | W | Adds a defname to the spawn group with the specified weight. |
+| - |
+| [[RESOURCES]] | R | Gets a list of defnames contained in the spawn group. |
+| - |
+| [[RESOURCES]].COUNT | R | Gets the number of defnames in the spawn group. |
+| - |
+| [[RESOURCES]]*.n*.KEY | R | Gets the *nth* defname in the spawn group. *(1-based)* |
+| - |
+| [[RESOURCES]]*.n*.VAL | R | Gets the weight of the *nth* defname in the spawn group. *(1-based)* |
 
 
 ## Examples
@@ -82,5 +80,5 @@ SERV.LOG Picked '<SERV.SPAWN.<ARGS>.RESOURCES.<LOCAL.INDEX>.KEY>'.
 RETURN
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

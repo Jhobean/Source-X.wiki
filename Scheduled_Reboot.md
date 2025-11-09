@@ -45,4 +45,4 @@ I've never tried running Sphere as a service, so we'll use the first method. Fol
 
 Now you need to navigate to your Startup folder (*C:\Documents and Settings\<USER_NAME>\Start Menu\Programs\Startup or Start > All Programs > Startup*). Paste the shortcut into this folder (Ctrl+V). You're done! Sphere should now start on every boot.
 
-[Category:Articles](Category:Articles.md)
+[[Category:Articles]]

@@ -1,7 +1,7 @@
 # SKILLMENU
 
 __FORCETOC__
-Skill menus are a more advanced form of [MENU](MENU.md) where options can be hidden from the client based on criteria.
+Skill menus are a more advanced form of [[MENU]] where options can be hidden from the client based on criteria.
 
 ## Syntax
 The syntax for a skill menu is identical to a menu except for the definition starting with [SKILLMENU rather than [MENU. As with menus there are both text-based and item-based styles possible. Only the syntax for the item-based style of skill menu is shown below:
@@ -19,38 +19,34 @@ ON=*baseid* @*hue*, *text*<br />
 <br />
 </tt>
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Description**
-|-
-| *defname* || The menu's defname.
-|-
-| *title* || The title of the menu. Properties and references of the object the menu was called on can be accessed.
-|-
-| *baseid* || The item [BASEID](BASEID.md) to display for the button.
-|-
-| *hue* || If the @*hue* syntax is used, the item will be displayed in the specified colour.
-|-
-| *text* || The text to display for the option. Properties of the ITEMDEF that *baseid* refers to can be accessed.
-|-
-| *script* || The script to run when the button is pressed.
-|-
-|}
+| **Name** | **Description** |
+| - |
+| *defname* | The menu's defname. |
+| - |
+| *title* | The title of the menu. Properties and references of the object the menu was called on can be accessed. |
+| - |
+| *baseid* | The item [[BASEID]] to display for the button. |
+| - |
+| *hue* | If the @*hue* syntax is used, the item will be displayed in the specified colour. |
+| - |
+| *text* | The text to display for the option. Properties of the ITEMDEF that *baseid* refers to can be accessed. |
+| - |
+| *script* | The script to run when the button is pressed. |
+| - |
 
 
 ## Functions
 Whilst the syntax for a skill menu is identical to a menu, the difference is that before displaying an option to the client Sphere will search the *script* lines for the following functions (more than one can be present). These functions affect the visibility of the menu option.
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Description**
-|-
-| [MAKEITEM](MAKEITEM.md) *item_baseid* || Checks if the client meets the criteria for crafting the item ([SKILLREQ](SKILLREQ.md) and [RESOURCES](RESOURCES.md) properties on the item's [ITEMDEF](ITEMDEF.md)).
-|-
-| [SKILLMENU](SKILLMENU.md) *skillmenu_id* || Searches the skillmenu to see what options are available to the client. If there are no visible items in the submenu then the option will be hidden from the client.
-|-
-| [TEST](TEST.md) *resource_or_skill_list* || Checks if the client possesses all of the listed resources/skills. If they do not then the menu option will not be available to them.
-|-
-| [TESTIF](TESTIF.md) *condition* || Checks the condition. If it evaluates to false then the menu option will not be available to the client.
-|}
+| **Name** | **Description** |
+| - |
+| [[MAKEITEM]] *item_baseid* | Checks if the client meets the criteria for crafting the item ([[SKILLREQ]] and [[RESOURCES]] properties on the item's [[ITEMDEF]]). |
+| - |
+| [[SKILLMENU]] *skillmenu_id* | Searches the skillmenu to see what options are available to the client. If there are no visible items in the submenu then the option will be hidden from the client. |
+| - |
+| [[TEST]] *resource_or_skill_list* | Checks if the client possesses all of the listed resources/skills. If they do not then the menu option will not be available to them. |
+| - |
+| [[TESTIF]] *condition* | Checks the condition. If it evaluates to false then the menu option will not be available to the client. |
 
 
 ## Triggers
@@ -62,13 +58,11 @@ If the client cancels the menu (by right-clicking it, or for text-based menus by
 
 In both cases, the following references and arguments are available:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Description**
-|-
-| **[I](I.md)** || The [character](Characters.md) or [item](Items.md) that the MENU function was called from.
-|-
-| **[SRC](SRC.md)** || The client operating the menu.
-|}
+| **Name** | **Description** |
+| - |
+| **[[I]]** | The [[Characters]] or [[Items]] that the MENU function was called from. |
+| - |
+| **[[SRC]]** | The client operating the menu. |
 
 
 ## Examples
@@ -119,5 +113,5 @@ ON=0 Nothing
 	SRC.SYSMESSAGE You get nothing!	     // no special function here, this option will always be visible
 	RETURN
 ```
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

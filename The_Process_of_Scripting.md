@@ -246,4 +246,4 @@ This is where the fun begins. This is where you begin taking old things and make
 **Step 6: EVALUATION**<br />
 Unfortunately, since SPHERE is a closed-source project, this option is unavailable. Generally, it would make you think about how to improve the system, like I tried to do when I suggested the TARGET function to the SPHERE devs back in version .42, when no one thought targeting was possible. Just be as cordial as possible in the process.
 
-[Category:Articles](Category:Articles.md)
+[[Category:Articles]]

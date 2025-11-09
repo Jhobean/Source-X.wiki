@@ -1,6 +1,6 @@
 # Using MySQL
 
-{{Languages|Using_MySQL}}
+
 
 ## Installation
 In order to use MySQL for your SphereServer, you must first install MySQL onto your computer. You can find a tutorial on how to install MySQL in the [http://dev.mysql.com/doc/mysql/en/installing.html MySQL Reference Manual].
@@ -42,39 +42,35 @@ If you find the line "*MySQL debug: MySQL not connected!*" in your console, this
 MySQL has a number of basic commands you will need to know. In Sphere, these commands differ slightly in use, because they have to be used in conjunction with Sphere commands.
 
 
-In Sphere, all MySQL commands will begin with the **DB** object. You can view a full list of all the properties and functions of the DB object in the [Database](Database.md) object page of the [Reference Compendium](:Category:Reference_Compendium.md).
+In Sphere, all MySQL commands will begin with the **DB** object. You can view a full list of all the properties and functions of the DB object in the [[Database]] object page of the [[:Category:Reference_Compendium]].
 
 
 ### DB Properties
 Syntax: &lt;DB.&lt;*property*&gt;&gt;
 
-{| border="1"
-| **Property** || **Description**
-|-
-| CONNECTED || Returns 1 if the server is connected to MySQL, and 0 if it is not.
-|-
-| ROW.NUMROWS || The number of rows returned by the last query.
-|-
-| ROW.NUMCOLS || The number of columns returned by the last query.
-|-
-| ROW.* || A list of all of the columns returned by the last query. Both column names and numbers are saved in the list, so you can reference them using indexes (1,2,3) or column names (id, name, etc.).
-|}
+| **Property** | **Description** |
+| - |
+| CONNECTED | Returns 1 if the server is connected to MySQL, and 0 if it is not. |
+| - |
+| ROW.NUMROWS | The number of rows returned by the last query. |
+| - |
+| ROW.NUMCOLS | The number of columns returned by the last query. |
+| - |
+| ROW.* | A list of all of the columns returned by the last query. Both column names and numbers are saved in the list, so you can reference them using indexes (1,2,3) or column names (id, name, etc.). |
 
 
 ### DB Methods
 Syntax: DB.&lt;*method*&gt;
 
-{| border="1"
-| **Method** || **Description**
-|-
-| CLOSE || Disconnects from the MySQL server.
-|-
-| CONNECT || Connects to the MySQL using the information supplied in Sphere.ini.
-|-
-| EXECUTE || Executes the given MySQL commands without returning any information.
-|-
-| QUERY || Returns information from the MySQL database, filling the ROW.* properties.
-|}
+| **Method** | **Description** |
+| - |
+| CLOSE | Disconnects from the MySQL server. |
+| - |
+| CONNECT | Connects to the MySQL using the information supplied in Sphere.ini. |
+| - |
+| EXECUTE | Executes the given MySQL commands without returning any information. |
+| - |
+| QUERY | Returns information from the MySQL database, filling the ROW.* properties. |
 
 
 ## Examples
@@ -135,11 +131,9 @@ Now that the fields have been explained, we need to insert information into the 
 
 This command will make the table of information look something like this: 
 
-{| border="1"
-| **demo** || **id** || **account** || **guild** || **kills** || **fame** || **karma**
-|-
-| row.1 || 1 || warangel || Staff_Ownage || 2 || 15,000 || -7,000
-|}
+| **demo** | **id** | **account** | **guild** | **kills** | **fame** | **karma** |
+| - |
+| row.1 | 1 | warangel | Staff_Ownage | 2 | 15,000 | -7,000 |
 
 
 ### Simple MySQL and PHP Output Tutorial
@@ -236,4 +230,4 @@ The output we receive using this method of reading the table should look somethi
 #### Conclusion
 This method of writing to the table and reading using PHP can be used to create nearly anything you can imagine in terms of data storage and retrieval systems. Something like this could be combined to make an online interactive control panel for your shard administrators, a duel system that shows scores online, or any number of things. Where there's a will there's a way, and with this article you now have both.
 
-[Category:Articles](Category:Articles.md)
+[[Category:Articles]]

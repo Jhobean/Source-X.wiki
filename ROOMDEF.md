@@ -1,7 +1,7 @@
 # ROOMDEF
 
 __FORCETOC__
-Within [regions](Regions.md) you can also define rooms, which are basically 'sub-regions' that exist inside the area which may represent buildings within a town or a boss room within a dungeon. Rooms are almost identical to region.
+Within [[Regions]] you can also define rooms, which are basically 'sub-regions' that exist inside the area which may represent buildings within a town or a boss room within a dungeon. Rooms are almost identical to region.
 
 **Sphere 56b**
  ROOMDEF  cannot possess events, triggers or tags.
@@ -23,64 +23,60 @@ RECT=*left, top, right, bottom, map*<br />
 ## Properties
 Within the room definition the following properties are also available to customise the behaviour of the area.
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [ANNOUNCE](ANNOUNCE.md) || RW || Gets or sets whether or not there will be an announcement when someone enters or exits the room.
-|-
-| [ARENA](ARENA.md) || RW || Gets or sets whether or not the room is considered to be an arena.
-|-
-| [BUILDABLE](BUILDABLE.md) || RW || Gets or sets whether or not players can place buildings and ships in the room.
-|-
-| [EVENTS](EVENTS_(Property).md) *regiontype_defname* || W || Adds a region event to the region.
-|-
-| [FLAGS](FLAGS.md) || RW || Gets or sets the room's attributes.
-|-
-| [GATE](GATE.md) || RW || Gets or sets whether or not casting the gate travel spell is allowed in the room.
-|-
-| [GROUP](GROUP.md) || RW || Gets or sets a group name for the room.
-|-
-| [GUARDED](GUARDED.md) || RW || Gets or sets whether or not guards can be called within the room.
-|-
-| [MAGIC](MAGIC.md) || RW || Gets or sets whether or not there is an anti-magic field in the room.
-|-
-| [MARK](MARK.md) || RW || Gets or sets whether or not casting the mark spell is allowed in the room.
-|-
-| [NAME](NAME.md) || RW || Gets or sets the name of the room.
-|-
-| [NOBUILD](NOBUILD.md) || RW || Gets or sets whether or not players can place buildings in the room.
-|-
-| [NODECAY](NODECAY.md) || RW || Gets or sets whether or not items will decay in the room.
-|-
-| [NOPVP](NOPVP.md) || RW || Gets or sets whether or not PvP combat is allowed in the room.
-|-
-| [P](P.md) || RW || Gets or sets the location of the room (used when using the [GO](GO.md) command).
-|-
-| [RECALL](RECALL.md) || RW || Gets or sets whether or not casting the recall spell is allowed in the room.
-|-
-| [RECALLIN](RECALLIN.md) || RW || Gets or sets whether or not it is possible to use the recall spell to enter the room.
-|-
-| [RECALLOUT](RECALLOUT.md) || RW || Gets or sets whether players can recall out of the room.
-|-
-| [SAFE](SAFE.md) || RW || Gets or sets whether or not the room is a safe zone.
-|-
-| [TAG](TAG.md)*.name* || RW || Gets or sets the value of a TAG.
-|-
-| [UNDERGROUND](UNDERGROUND.md) || RW || Gets or sets whether or not the room is considered to be underground.
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[ANNOUNCE]] | RW | Gets or sets whether or not there will be an announcement when someone enters or exits the room. |
+| - |
+| [[ARENA]] | RW | Gets or sets whether or not the room is considered to be an arena. |
+| - |
+| [[BUILDABLE]] | RW | Gets or sets whether or not players can place buildings and ships in the room. |
+| - |
+| [[EVENTS_[[Property]]]] *regiontype_defname* | W | Adds a region event to the region. |
+| - |
+| [[FLAGS]] | RW | Gets or sets the room's attributes. |
+| - |
+| [[GATE]] | RW | Gets or sets whether or not casting the gate travel spell is allowed in the room. |
+| - |
+| [[GROUP]] | RW | Gets or sets a group name for the room. |
+| - |
+| [[GUARDED]] | RW | Gets or sets whether or not guards can be called within the room. |
+| - |
+| [[MAGIC]] | RW | Gets or sets whether or not there is an anti-magic field in the room. |
+| - |
+| [[MARK]] | RW | Gets or sets whether or not casting the mark spell is allowed in the room. |
+| - |
+| [[NAME]] | RW | Gets or sets the name of the room. |
+| - |
+| [[NOBUILD]] | RW | Gets or sets whether or not players can place buildings in the room. |
+| - |
+| [[NODECAY]] | RW | Gets or sets whether or not items will decay in the room. |
+| - |
+| [[NOPVP]] | RW | Gets or sets whether or not PvP combat is allowed in the room. |
+| - |
+| [[P]] | RW | Gets or sets the location of the room (used when using the [[GO]] command). |
+| - |
+| [[RECALL]] | RW | Gets or sets whether or not casting the recall spell is allowed in the room. |
+| - |
+| [[RECALLIN]] | RW | Gets or sets whether or not it is possible to use the recall spell to enter the room. |
+| - |
+| [[RECALLOUT]] | RW | Gets or sets whether players can recall out of the room. |
+| - |
+| [[SAFE]] | RW | Gets or sets whether or not the room is a safe zone. |
+| - |
+| [[TAG]]*.name* | RW | Gets or sets the value of a TAG. |
+| - |
+| [[UNDERGROUND]] | RW | Gets or sets whether or not the room is considered to be underground. |
 
 ## Triggers
 Within the room definition the following properties are also available to customise the behaviour of the area.
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Trigger** || **Description**
-|-
-| [@Enter](@Enter.md) || Fires when a room is entered (56c)
-|-
-| [@Exit](@Exit.md) || Fires when a room is exited (56c)
-|-
-| [@Step](@Step.md) || Fires when a step is taken inside a room (56c)
-|}
+| **Trigger** | **Description** |
+| - |
+| [[@Enter]] | Fires when a room is entered (56c) |
+| - |
+| [[@Exit]] | Fires when a room is exited (56c) |
+| - |
+| [[@Step]] | Fires when a step is taken inside a room (56c) |
 
 
 ## Examples
@@ -109,5 +105,5 @@ P=1653,2967,0,0
 RECT=1648,2957,1658,2977,0
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

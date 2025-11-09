@@ -1,6 +1,6 @@
 # Server Functions
 
-{{Languages|Server_Functions}}
+
 
 __FORCETOC__
 
@@ -15,26 +15,22 @@ This function is called every time when someone connects from [https://forum.sph
 
 **Variables**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **In/Out** || **Description**
-|-
-| *LOCAL.Account* || O || Account name.
-|-
-| *LOCAL.IP* || O || Ip address.
-|}
+| **Name** | **In/Out** | **Description** |
+| - |
+| *LOCAL.Account* | O | Account name. |
+| - |
+| *LOCAL.IP* | O | Ip address. |
 
 
 **Return Values**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Value** || **Description**
-|-
-| 0 || Block the connection.
-|-
-| 1 || Block the connection and send warning message.
-|-
-| 2 || Allow the connection. (Default)
-|}
+| **Value** | **Description** |
+| - |
+| 0 | Block the connection. |
+| - |
+| 1 | Block the connection and send warning message. |
+| - |
+| 2 | Allow the connection. (Default) |
 
 
 ### f_onaccount_connect
@@ -43,26 +39,22 @@ This function is called when someone trying to connect server before password ch
 
 **Variables**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **In/Out** || **Description**
-|-
-| *LOCAL.Account* || O || Given account name.
-|-
-| *LOCAL.IP* || O || Ip address.
-|}
+| **Name** | **In/Out** | **Description** |
+| - |
+| *LOCAL.Account* | O | Given account name. |
+| - |
+| *LOCAL.IP* | O | Ip address. |
 
 
 **Return Values**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Value** || **Description**
-|-
-| 0 || Continue to connection. (Default)
-|-
-| 1 || Block the connection and send the wrong password warning.
-|-
-| 6 || Skip password check. (Password check must be done with script)
-|}
+| **Value** | **Description** |
+| - |
+| 0 | Continue to connection. (Default) |
+| - |
+| 1 | Block the connection and send the wrong password warning. |
+| - |
+| 6 | Skip password check. (Password check must be done with script) |
 
 
 ### f_onaccount_login
@@ -71,24 +63,20 @@ This function is called when someone connected server with correct password.
 
 **Variables**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **In/Out** || **Description**
-|-
-| *ARGS* || O || Given account name.
-|-
-| *ARGO* || O || Client name.
-|}
+| **Name** | **In/Out** | **Description** |
+| - |
+| *ARGS* | O | Given account name. |
+| - |
+| *ARGO* | O | Client name. |
 
 
 **Return Values**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Value** || **Description**
-|-
-| 0 || Continue to connection. (Default)
-|-
-| 1 || Block the connection.
-|}
+| **Value** | **Description** |
+| - |
+| 0 | Continue to connection. (Default) |
+| - |
+| 1 | Block the connection. |
 
 
 ### f_onaccount_create
@@ -97,19 +85,15 @@ This function is called when new account created.
 
 **Variables**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **In/Out** || **Description**
-|-
-| *ARGS* || O || Created account name.
-|}
+| **Name** | **In/Out** | **Description** |
+| - |
+| *ARGS* | O | Created account name. |
 
 
 **Return Values**
 ----
-{| border="1" cellspacing="4" cellpadding="4"
-| **Value** || **Description**
-|-
-| 0 || Allow account creation. (Default)
-|-
-| 1 || Deny account creation.
-|}
+| **Value** | **Description** |
+| - |
+| 0 | Allow account creation. (Default) |
+| - |
+| 1 | Deny account creation. |

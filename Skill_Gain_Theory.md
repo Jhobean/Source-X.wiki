@@ -1,6 +1,6 @@
 # Skill Gain Theory
 
-{{Languages|Skill_Gain_Theory}}
+
 
 *Skill Gain Theory*<br />
 *By Taran*
@@ -9,7 +9,7 @@
 This is a topic of much debate on any SPHERE scripting forum, because no one can seem to agree on an appropriate method to implement a customized skill gain script. What IS agreed upon, however, is that the default skill gain system that is hardcoded into SPHERE is not customizable enough to meet the standards of today's shards. Stat gain is equally terrible. 
 
 
-The obvious way to implement a skill gain script is to use the [@SkillStart](@SkillStart.md) event, which fires any time the player starts to use any skill. The skill being used is passed into @SkillStart as &lt;ARGN1&gt;
+The obvious way to implement a skill gain script is to use the [[@SkillStart]] event, which fires any time the player starts to use any skill. The skill being used is passed into @SkillStart as &lt;ARGN1&gt;
 
 
 ```ON=@SkillStart
@@ -159,4 +159,4 @@ Two lines. It looks a lot better than the script above it, right? But how does i
 In-game, type .01 452 and see what happens. Your alchemy goes to 45.2. Now, do it again with a different skill number. Try 01D, I think that's taming. So you see, this script will increment the skill for ALL skill numbers, in two lines of code. 
 
 
-[Category: Articles](Category:_Articles.md)
+[[Category:_Articles]]

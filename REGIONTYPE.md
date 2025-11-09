@@ -1,10 +1,10 @@
 # REGIONTYPE
 
 __FORCETOC__
-A REGIONTYPE definition contains a set of trigger scripts which can be attached to [regions](Regions.md). A region type can also define which resources can be found inside the region. There are different properties that can be used to attach an region type block to a region or set of regions:
-* [Region definitions](AREADEF.md) via their [EVENTS](EVENTS.md) or [RESOURCES](RESOURCES.md) property.
-* [Region objects](Regions.md) via their [EVENTS](EVENTS.md) or [RESOURCES](RESOURCES.md) property.
-* All [regions](Regions.md) via the [EVENTSREGION](EVENTSREGION.md) setting in Sphere.ini (triggers only).
+A REGIONTYPE definition contains a set of trigger scripts which can be attached to [[Regions]]. A region type can also define which resources can be found inside the region. There are different properties that can be used to attach an region type block to a region or set of regions:
+* [[AREADEF]] via their [[EVENTS]] or [[RESOURCES]] property.
+* [[Regions]] via their [[EVENTS]] or [[RESOURCES]] property.
+* All [[Regions]] via the [[EVENTSREGION]] setting in Sphere.ini (triggers only).
 
 
 ## Syntax
@@ -21,10 +21,10 @@ ON=*trigger_name*<br />
 <br /></tt>
 
 
-Any number of triggers can be handled by one [REGIONTYPE](REGIONTYPE.md) definition, however it is not possible to handle the same trigger twice without using multiple definitions.
+Any number of triggers can be handled by one [[REGIONTYPE]] definition, however it is not possible to handle the same trigger twice without using multiple definitions.
 
 
-The trigger name can be the name of any [region trigger](Regions#Triggers.md). The return value from the script can affect Sphere's hardcoded behaviour in different ways. See the documentation for the trigger to discover what parameters are passed in to each trigger and what the return values do.
+The trigger name can be the name of any [[Regions#Triggers]]. The return value from the script can affect Sphere's hardcoded behaviour in different ways. See the documentation for the trigger to discover what parameters are passed in to each trigger and what the return values do.
 
 
 
@@ -39,33 +39,31 @@ RESOURCES=*weight* *resource*<br />
 <br /></tt>
 
 
-The *item_type* parameter should be the item or terrain [TYPE](TYPE.md) that the resources can be gathered from.
+The *item_type* parameter should be the item or terrain [[TYPE]] that the resources can be gathered from.
 
 
 ## Properties
 The following properties are available when defining a region type:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [CALCMEMBERINDEX](CALCMEMBERINDEX.md) || R || Selects a resource from the region type at random, and returns its zero-based index.
-|-
-| [CALCMEMBERINDEX](CALCMEMBERINDEX.md) *character_uid* || R || Selects a resource from the region type at random based on the resource available to the specified character, and returns its zero-based index.
-|-
-| [DEFNAME](DEFNAME.md) || W || Sets the region type's defname.
-|-
-| [RESOURCES](RESOURCES.md) *weight* *resource_defname* || W || Adds a region resource to the region type. Accepts a comma-separated list of resources.
-|-
-| [RESOURCES](RESOURCES.md) || R || Gets a list of resources attached to the region type.
-|-
-| [RESOURCES](RESOURCES.md).COUNT || R || Gets the number of different resources attached to the region type.
-|-
-| [RESOURCES](RESOURCES.md)*.n*.KEY || R || Gets the defname of the *nth* resource attached to the region type. *(1-based)*
-|-
-| [RESOURCES](RESOURCES.md)*.n*.VAL || R || Gets the weight of the *nth* resource attached to the region type. *(1-based)*
-|-
-| [WEIGHT](WEIGHT.md) || W || Sets the weight of the last resource added to the region type.
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[CALCMEMBERINDEX]] | R | Selects a resource from the region type at random, and returns its zero-based index. |
+| - |
+| [[CALCMEMBERINDEX]] *character_uid* | R | Selects a resource from the region type at random based on the resource available to the specified character, and returns its zero-based index. |
+| - |
+| [[DEFNAME]] | W | Sets the region type's defname. |
+| - |
+| [[RESOURCES]] *weight* *resource_defname* | W | Adds a region resource to the region type. Accepts a comma-separated list of resources. |
+| - |
+| [[RESOURCES]] | R | Gets a list of resources attached to the region type. |
+| - |
+| [[RESOURCES]].COUNT | R | Gets the number of different resources attached to the region type. |
+| - |
+| [[RESOURCES]]*.n*.KEY | R | Gets the defname of the *nth* resource attached to the region type. *(1-based)* |
+| - |
+| [[RESOURCES]]*.n*.VAL | R | Gets the weight of the *nth* resource attached to the region type. *(1-based)* |
+| - |
+| [[WEIGHT]] | W | Sets the weight of the last resource added to the region type. |
 
 
 ## Examples
@@ -135,5 +133,5 @@ RESOURCES=0.1 mr_lothlorien
 RESOURCES=0.1 mr_diamond
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

@@ -1,6 +1,6 @@
 # Sendpacket
 
-{{Languages|Sendpacket}}
+
 
 *Sendpacket*<br />
 *By Taran*
@@ -83,17 +83,15 @@ In binary, each bit represents a power of two. Just like in our base-10 (decimal
 In the same way, a binary number can represent any number by using powers of two. Here's a short table of some bytes in binary and how they can be expanded into powers of two. If you would add and multiply those expressions, you would find that they add up to a decimal number. This means that for every decimal number, there is a number to match in binary. In fact, any number can be represented in ANY number base, without changing the value of the number. Certainly, you'll change what it looks like to a human, but you won't change the actual numeric value of the number.
 
 
-{| border="1"
-| 10010101 || 1 * 2 7 + 0 * 2 6 + 0 * 2 5 + 1 * 2 4 + 0 * 2 3 + 1 * 2 2 + 0 * 2 1 + 1 * 2 0  
-|-
-| 10011100 || 1 * 2 7 + 0 * 2 6 + 0 * 2 5 + 1 * 2 4 + 1 * 2 3 + 1 * 2 2 + 0 * 2 1 + 0 * 2 0  
-|-
-| 00100011 || 0 * 2 7 + 0 * 2 6 + 1 * 2 5 + 0 * 2 4 + 0 * 2 3 + 0 * 2 2 + 1 * 2 1 + 1 * 2 0  
-|-
-| 01000101 || 0 * 2 7 + 1 * 2 6 + 0 * 2 5 + 0 * 2 4 + 0 * 2 3 + 1 * 2 2 + 0 * 2 1 + 1 * 2 0  
-|-
-| 00000011 || 0 * 2 7 + 0 * 2 6 + 0 * 2 5 + 0 * 2 4 + 0 * 2 3 + 0 * 2 2 + 1 * 2 1 + 1 * 2 0  
-|}
+| 10010101 | 1 * 2 7 + 0 * 2 6 + 0 * 2 5 + 1 * 2 4 + 0 * 2 3 + 1 * 2 2 + 0 * 2 1 + 1 * 2 0 |
+| - |
+| 10011100 | 1 * 2 7 + 0 * 2 6 + 0 * 2 5 + 1 * 2 4 + 1 * 2 3 + 1 * 2 2 + 0 * 2 1 + 0 * 2 0 |
+| - |
+| 00100011 | 0 * 2 7 + 0 * 2 6 + 1 * 2 5 + 0 * 2 4 + 0 * 2 3 + 0 * 2 2 + 1 * 2 1 + 1 * 2 0 |
+| - |
+| 01000101 | 0 * 2 7 + 1 * 2 6 + 0 * 2 5 + 0 * 2 4 + 0 * 2 3 + 1 * 2 2 + 0 * 2 1 + 1 * 2 0 |
+| - |
+| 00000011 | 0 * 2 7 + 0 * 2 6 + 0 * 2 5 + 0 * 2 4 + 0 * 2 3 + 0 * 2 2 + 1 * 2 1 + 1 * 2 0 |
 
 
 So, as you can see, powers of two are very important to the computer and to the computer programmer. So, when someone decided that we needed to make groupings of bits (similar to the way that we have groupings called hundreds and thousands in the decimal system), they decided they were going to use powers of two to group them. The smallest grouping of bits is called a nibble. A nibble is equal to exactly 4 binary digits. For example, 1001 and 0001 are nibbles, but 0001010 consists of more than one nibble. Can you spot them? You're right, the two nibbles in 0001010 are 0000 and 1010. Adding a zero to the front of a binary number does not change its value. 
@@ -186,45 +184,43 @@ SERV.ALLCLIENTS SENDPACKET 0C0 <ARGV[0]> D<SRC.UID> D<UID> W<ARGV[1]> W<SRC.P.X>
 We see here that this command requires a lot of information, which explains the long script. Actually, the best idea would be to break the script down into its constituent pieces. You'll see that each piece corresponds to a part of the packet description.
 
 
-{| cellpadding="4"
-| **Data**             || **Length**  || **Description**
-|-
-| 0C0              || 1 byte  || The command ID
-|-
-| &lt;ARGV[0]&gt;  || 1 byte  || The first argument, which is a one-byte EFFECT type
-|-
-| D&lt;SRC.UID&gt; || 4 bytes || The UID of the source of the effect
-|-
-| D&lt;UID&gt;     || 4 bytes || The UID of the target of the effect
-|-
-| W&lt;ARGV[1]&gt; || 2 bytes || The ID of the item to display as the effect
-|-
-| W&lt;SRC.P.X&gt; || 2 bytes || The X coordinate of the source
-|-
-| W&lt;SRC.P.Y&gt; || 2 bytes || The Y coordinate of the source
-|-
-| &lt;SRC.P.Z&gt;  || 1 byte  || The Z coordinate of the source
-|-
-| W&lt;P.X&gt;     || 2 bytes || The X coordinate of the destination
-|-
-| W&lt;P.Y&gt;     || 2 bytes || The Y coordinate of the destination
-|-
-| &lt;P.Z&gt;      || 1 byte  || The Z coordinate of the destination
-|-
-| &lt;ARGV[2]&gt;  || 1 byte  || The speed of the effect (if it's flying)
-|-
-| &lt;ARGV[3]&gt;  || 1 byte  || The duration of the effect (in animation frames)
-|-
-| 00 00      || 2 bytes || This is marked in the packet guide as "unknown."  Usually, if something is unknown, it's safe to leave it as 0, so we put two 0 bytes here.  It would also be safe to do this: <tt>W00</tt>
-|-
-| 00         || 1 byte  || Fixed direction.  I'm not sure what this means, but we're going to set it to zero since we're not sure.  It does not adversely affect the script.
-|-
-| &lt;ARGV[4]&gt;  || 1 byte  || Explosion.  This should either be a 1 or a 0, depending on if you want an explosion or not.
-|-
-| D&lt;ARGV[5]&gt; || 4 bytes || The hue of the effect.  I wasn't aware that hues were 4 bytes, but apparently they are.  That's odd, because SPHERE represents colors as 2 bytes. Anyway, the D prefix doesn't care how many bytes you give it. You're getting four in the return value, no matter what.
-|-
-| D&lt;ARGV[6]&gt; || 4 bytes || Change the seventh argument into a 4-byte number.
-|}
+| **Data** | **Length** | **Description** |
+| - |
+| 0C0 | 1 byte | The command ID |
+| - |
+| &lt;ARGV[0]&gt; | 1 byte | The first argument, which is a one-byte EFFECT type |
+| - |
+| D&lt;SRC.UID&gt; | 4 bytes | The UID of the source of the effect |
+| - |
+| D&lt;UID&gt; | 4 bytes | The UID of the target of the effect |
+| - |
+| W&lt;ARGV[1]&gt; | 2 bytes | The ID of the item to display as the effect |
+| - |
+| W&lt;SRC.P.X&gt; | 2 bytes | The X coordinate of the source |
+| - |
+| W&lt;SRC.P.Y&gt; | 2 bytes | The Y coordinate of the source |
+| - |
+| &lt;SRC.P.Z&gt; | 1 byte | The Z coordinate of the source |
+| - |
+| W&lt;P.X&gt; | 2 bytes | The X coordinate of the destination |
+| - |
+| W&lt;P.Y&gt; | 2 bytes | The Y coordinate of the destination |
+| - |
+| &lt;P.Z&gt; | 1 byte | The Z coordinate of the destination |
+| - |
+| &lt;ARGV[2]&gt; | 1 byte | The speed of the effect (if it's flying) |
+| - |
+| &lt;ARGV[3]&gt; | 1 byte | The duration of the effect (in animation frames) |
+| - |
+| 00 00 | 2 bytes | This is marked in the packet guide as "unknown."  Usually, if something is unknown, it's safe to leave it as 0, so we put two 0 bytes here.  It would also be safe to do this: <tt>W00</tt> |
+| - |
+| 00 | 1 byte | Fixed direction.  I'm not sure what this means, but we're going to set it to zero since we're not sure.  It does not adversely affect the script. |
+| - |
+| &lt;ARGV[4]&gt; | 1 byte | Explosion.  This should either be a 1 or a 0, depending on if you want an explosion or not. |
+| - |
+| D&lt;ARGV[5]&gt; | 4 bytes | The hue of the effect.  I wasn't aware that hues were 4 bytes, but apparently they are.  That's odd, because SPHERE represents colors as 2 bytes. Anyway, the D prefix doesn't care how many bytes you give it. You're getting four in the return value, no matter what. |
+| - |
+| D&lt;ARGV[6]&gt; | 4 bytes | Change the seventh argument into a 4-byte number. |
 
 
 Interestingly enough, this "render mode" number determines transparency or fading of effects. This could lead to some fun things. 
@@ -239,4 +235,4 @@ And that's about it for sending packets. Maybe later I'll post a way to divide a
 It can't do anything for which there is no packet. This one should seem obvious. An example is an idea that proposed coloring tilepics in gumps. The client simply doesn't support that, so we can't do it. It can't do anything that requires two-way communication. For example, you could send a dialog to the client using a very very long SENDPACKET, but the server won't be expecting a response, and you won't be able to handle events in your dialog. It could become very laggy if you send a lot of huge packets to a lot of players. Different clients support different packets. I believe that the hued effects are relatively new, so older clients like 2.0.0 or 1.26.4 may not support them. Clients greater than about 2.0.7 should support all packets listed in the Guide. And that's it. Easy, right?  :)
 
 
-[Category: Articles](Category:_Articles.md)
+[[Category:_Articles]]

@@ -7,23 +7,21 @@ A skill class restricts the maximum skill and stat values that a character can h
 ## Properties
 The following properties are available when defining a skill class:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [DEX](DEX.md) || RW || Gets or sets the maximum dexterity value allowed for characters with the class.
-|-
-| [INT](INT.md) || RW || Gets or sets the maximum intelligence value allowed for characters with the class.
-|-
-| [NAME](NAME.md) || RW || Gets or sets the name of the class.
-|-
-| *skill_key* || RW || Gets or sets the maximum amount of *skill_key* is allowed for characters with the class.
-|-
-| [SKILLSUM](SKILLSUM.md) || RW || Gets or sets the maximum skill total allowed for characters with the class.
-|-
-| [STATSUM](STATSUM.md) || RW || Gets or sets the maximum stat total allowed for characters with the class. (dexterity, intelligence and strength)
-|-
-| [STR](STR.md) || RW || Gets or sets the maximum strength value allowed for characters with the class.
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[DEX]] | RW | Gets or sets the maximum dexterity value allowed for characters with the class. |
+| - |
+| [[INT]] | RW | Gets or sets the maximum intelligence value allowed for characters with the class. |
+| - |
+| [[NAME]] | RW | Gets or sets the name of the class. |
+| - |
+| *skill_key* | RW | Gets or sets the maximum amount of *skill_key* is allowed for characters with the class. |
+| - |
+| [[SKILLSUM]] | RW | Gets or sets the maximum skill total allowed for characters with the class. |
+| - |
+| [[STATSUM]] | RW | Gets or sets the maximum stat total allowed for characters with the class. (dexterity, intelligence and strength) |
+| - |
+| [[STR]] | RW | Gets or sets the maximum strength value allowed for characters with the class. |
 
 
 ## Examples
@@ -97,5 +95,5 @@ Ninjitsu=100.0
 Spellweaving=100.0
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

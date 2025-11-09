@@ -1,6 +1,6 @@
 # SPELL
 
-{{Languages|SPELL}}
+
 
 __FORCETOC__
 A spell block defines the basic properties and behaviours of a spell.
@@ -9,74 +9,70 @@ A spell block defines the basic properties and behaviours of a spell.
 ## Properties
 The following properties are available when defining a spell:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [CAST_TIME](CAST_TIME.md) || RW || Gets or sets the length of time it takes to cast the spell, in tenths of a second. Accepts multiple values to adjust based on skill level.
-|-
-| [DEFNAME](DEFNAME.md) || RW || Gets or sets the spell's defname.
-|-
-| [DURATION](DURATION.md) || RW || Gets or sets the duration of the spell's affect in tenths of a second, if applicable. Accepts multiple values to adjust based on skill level.
-|-
-| [EFFECT](EFFECT.md) || RW || Gets or sets the strength of the spell. Accepts multiple values to adjust based on skill level.
-|-
-| [EFFECT_ID](EFFECT_ID.md) || RW || Gets or sets the ID of the spell's visual effect.
-|-
-| [FLAGS](FLAGS.md) || RW || Gets or sets the spell's attribute flags.
-|-
-| [GROUP](GROUP.md) || RW || Gets or sets the spell's group flags.
-|-
-| [INTERRUPT](INTERRUPT.md) || RW || Gets or sets the chance of a character being interrupted when hit in combat while casting the spell. Accepts multiple values to adjust based on skill level.
-|-
-| [MANAUSE](MANAUSE.md) || Rw || Gets or sets the number of mana points needed to cast the spell.
-|-
-| [NAME](NAME.md) || RW || Gets or sets the name of the spell.
-|-
-| [PROMPT_MSG](PROMPT_MSG.md) || RW || Gets or sets the message shown when a character casts the spell, and also forces characters to select a target when non-empty.
-|-
-| [RESOURCES](RESOURCES.md) || RW || Gets or sets the resources that are needed to cast the spell.
-|-
-| [RESOURCES](RESOURCES.md)*.n.KEY* || R || Gets the [BASEID](BASEID.md) of the nth resource needed to cast the spell. (zero-based)
-|-
-| [RESOURCES](RESOURCES.md)*.n.VAL* || R || Gets the amount of the nth resource needed to cast the spell. (zero-based)
-|-
-| [RUNE_ITEM](RUNE_ITEM.md) || RW || Gets or sets the [BASEID](BASEID.md) of the item that should be equipped when a spell has a duration.
-|-
-| [RUNES](RUNES.md) || RW || Gets or sets the spell's words of power.
-|-
-| [SCROLL_ITEM](SCROLL_ITEM.md) || RW || Gets or sets the [BASEID](BASEID.md) of the scroll that casts the spell.
-|-
-| [SKILLREQ](SKILLREQ.md) || RW || Gets or sets a list of skills that are needed to cast the spell.
-|-
-| [SOUND](SOUND.md) || RW || Gets or sets the ID of the sound that will be played when the spell is cast.
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[CAST_TIME]] | RW | Gets or sets the length of time it takes to cast the spell, in tenths of a second. Accepts multiple values to adjust based on skill level. |
+| - |
+| [[DEFNAME]] | RW | Gets or sets the spell's defname. |
+| - |
+| [[DURATION]] | RW | Gets or sets the duration of the spell's affect in tenths of a second, if applicable. Accepts multiple values to adjust based on skill level. |
+| - |
+| [[EFFECT]] | RW | Gets or sets the strength of the spell. Accepts multiple values to adjust based on skill level. |
+| - |
+| [[EFFECT_ID]] | RW | Gets or sets the ID of the spell's visual effect. |
+| - |
+| [[FLAGS]] | RW | Gets or sets the spell's attribute flags. |
+| - |
+| [[GROUP]] | RW | Gets or sets the spell's group flags. |
+| - |
+| [[INTERRUPT]] | RW | Gets or sets the chance of a character being interrupted when hit in combat while casting the spell. Accepts multiple values to adjust based on skill level. |
+| - |
+| [[MANAUSE]] | Rw | Gets or sets the number of mana points needed to cast the spell. |
+| - |
+| [[NAME]] | RW | Gets or sets the name of the spell. |
+| - |
+| [[PROMPT_MSG]] | RW | Gets or sets the message shown when a character casts the spell, and also forces characters to select a target when non-empty. |
+| - |
+| [[RESOURCES]] | RW | Gets or sets the resources that are needed to cast the spell. |
+| - |
+| [[RESOURCES]]*.n.KEY* | R | Gets the [[BASEID]] of the nth resource needed to cast the spell. (zero-based) |
+| - |
+| [[RESOURCES]]*.n.VAL* | R | Gets the amount of the nth resource needed to cast the spell. (zero-based) |
+| - |
+| [[RUNE_ITEM]] | RW | Gets or sets the [[BASEID]] of the item that should be equipped when a spell has a duration. |
+| - |
+| [[RUNES]] | RW | Gets or sets the spell's words of power. |
+| - |
+| [[SCROLL_ITEM]] | RW | Gets or sets the [[BASEID]] of the scroll that casts the spell. |
+| - |
+| [[SKILLREQ]] | RW | Gets or sets a list of skills that are needed to cast the spell. |
+| - |
+| [[SOUND]] | RW | Gets or sets the ID of the sound that will be played when the spell is cast. |
 
 
 
 ## Triggers
-The following table lists all of the triggers that can be placed under a spell definition. All of the triggers here have an equivalent @Spell trigger on the [character](Characters.md) object.
+The following table lists all of the triggers that can be placed under a spell definition. All of the triggers here have an equivalent @Spell trigger on the [[Characters]] object.
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Description** || **Sphere X only? **
-|-
-| [@Effect](@Effect.md) || Fires when a character or item is hit by the spell.
-|-
-| [@EffectAdd](@EffectAdd.md) || Fires when a spell memory item is being added.
-|-
-| [@EffectRemove](@EffectRemove.md) || Fires when a spell memory item is removed. || X
-|-
-| [@EffectTick](@EffectTick.md) || Fires when a character is under effect of a periodic spell (like Poison spell). || X
-|-
-| [@Fail](@Fail_(Spell_Trigger).md) || Fires when a character fails to cast the spell.
-|-
-| [@Select](@Select_(Spell_Trigger).md) || Fires when a character selects to cast the spell, or when Sphere checks if a character is capable of casting it.
-|-
-| [@Start](@Start_(Spell_Trigger).md) || Fires when a character starts to cast the spell.
-|-
-| [@Success](@Success_(Spell_Trigger).md) || Fires when a character successfully casts the spell.
-|-
-| [@TargetCancel](@TargetCancel.md) || Fires when a character cancels target selection for a spell they are casting.
-|}
+| **Name** | **Description** | **Sphere X only? ** |
+| - |
+| [[@Effect]] | Fires when a character or item is hit by the spell. |
+| - |
+| [[@EffectAdd]] | Fires when a spell memory item is being added. |
+| - |
+| [[@EffectRemove]] | Fires when a spell memory item is removed. | X |
+| - |
+| [[@EffectTick]] | Fires when a character is under effect of a periodic spell (like Poison spell). | X |
+| - |
+| [[@Fail_[[Spell_Trigger]]]] | Fires when a character fails to cast the spell. |
+| - |
+| [[@Select_[[Spell_Trigger]]]] | Fires when a character selects to cast the spell, or when Sphere checks if a character is capable of casting it. |
+| - |
+| [[@Start_[[Spell_Trigger]]]] | Fires when a character starts to cast the spell. |
+| - |
+| [[@Success_[[Spell_Trigger]]]] | Fires when a character successfully casts the spell. |
+| - |
+| [[@TargetCancel]] | Fires when a character cancels target selection for a spell they are casting. |
 
 ## Examples
 
@@ -102,5 +98,5 @@ SKILLREQ=MAGERY 10.0
 INTERRUPT=100.0,100.0
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Definitions](Category:_Definitions.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Definitions]]

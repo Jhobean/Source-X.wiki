@@ -1,6 +1,6 @@
 # WhoIsWho
 
-{{Languages|WhoIsWho}}
+
 
 Just to give you an impression about who is who of the contributors of this website, here's a small image gallery. 
 
@@ -14,22 +14,12 @@ photography of yourself to this page - just drop it into a <br />
 mail at the same mail address as above.<br /></tt>
 
 
-{| cellpadding="5"
-| http://www.lostland.de/swiki/bladecraft.jpg
-[http://www.sphereserver.net/index.php?showuser=30593 Admin BladeCraft]
-| http://www.lostland.de/swiki/cloudBR.jpg
-[http://www.sphereserver.net/index.php?showuser=24106 ClouD_BR]
-| http://www.lostland.de/swiki/furio.jpg
-[http://www.sphereserver.net/index.php?showuser=23903 Furio]
-| http://www.lostland.de/swiki/Jdog.jpg
-[http://www.sphereserver.net/index.php?showuser=9131 Jdog]
-|-
-| http://www.lostland.de/swiki/maximus.jpg
-[http://www.sphereserver.net/index.php?showuser=5247 Maximus]
-| http://www.lostland.de/swiki/pyromapes.jpg
-[http://www.sphereserver.net/index.php?showuser=6022 Pyromapes]
-| http://www.lostland.de/swiki/rattle.jpg
-[http://www.sphereserver.net/index.php?showuser=25714 Rattlehead]
-| http://www.lostland.de/swiki/saciBR.jpg
-[http://www.sphereserver.net/index.php?showuser=29706 SaCi_BR]
-|}
+| http://www.lostland.de/swiki/bladecraft.jpg |
+| http://www.lostland.de/swiki/cloudBR.jpg |
+| http://www.lostland.de/swiki/furio.jpg |
+| http://www.lostland.de/swiki/Jdog.jpg |
+| - |
+| http://www.lostland.de/swiki/maximus.jpg |
+| http://www.lostland.de/swiki/pyromapes.jpg |
+| http://www.lostland.de/swiki/rattle.jpg |
+| http://www.lostland.de/swiki/saciBR.jpg |

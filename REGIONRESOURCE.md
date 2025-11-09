@@ -1,6 +1,6 @@
 # REGIONRESOURCE
 
-{{Languages|REGIONRESOURCE}}
+
 
 __FORCETOC__
 A region resource block defines a resource that can be found in a region.
@@ -9,35 +9,31 @@ A region resource block defines a resource that can be found in a region.
 ## Properties
 The following properties are available when defining a region resource:
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Read/Write** || **Description**
-|-
-| [AMOUNT](AMOUNT.md) || RW || Gets or sets the initial amount of the resource available when it spawns. Accepts multiple values to build a weighted range of difficulty values.
-|-
-| [DEFNAME](DEFNAME.md) || W || Gets or sets the resource defname.
-|-
-| [REAP](REAP.md) || RW || Gets or sets the [BASEID](BASEID.md) of the resource item.
-|-
-| [REAPAMOUNT](REAPAMOUNT.md) || RW || Gets or sets the amount of the resource that can be gathered in one use of a skill. Accepts multiple values to adjust based on skill level.
-|-
-| [REGEN](REGEN.md) || RW || Gets or sets the length of time it takes for the resource to decay, in seconds.
-|-
-| [SKILL](SKILL_(Region_Resource_Property).md) || RW || Gets or sets the difficulty of gathering the resource. Accepts multiple values to build a weighted range of difficulty values.
-|}
+| **Name** | **Read/Write** | **Description** |
+| - |
+| [[AMOUNT]] | RW | Gets or sets the initial amount of the resource available when it spawns. Accepts multiple values to build a weighted range of difficulty values. |
+| - |
+| [[DEFNAME]] | W | Gets or sets the resource defname. |
+| - |
+| [[REAP]] | RW | Gets or sets the [[BASEID]] of the resource item. |
+| - |
+| [[REAPAMOUNT]] | RW | Gets or sets the amount of the resource that can be gathered in one use of a skill. Accepts multiple values to adjust based on skill level. |
+| - |
+| [[REGEN]] | RW | Gets or sets the length of time it takes for the resource to decay, in seconds. |
+| - |
+| [[SKILL_[[Region_Resource_Property]]]] | RW | Gets or sets the difficulty of gathering the resource. Accepts multiple values to build a weighted range of difficulty values. |
 
 
 ## Triggers
 Here is a list of all region resource triggers. Click on the trigger name for more detailed information such as arguments and examples.
 
-{| border="1" cellspacing="4" cellpadding="4"
-| **Name** || **Description**
-|-
-| [@ResourceFound](@ResourceFound.md) || Fires when the resource is spawned.
-|-
-| [@ResourceGather](@ResourceGather.md) || Fires when you are going to gather a resource.
-|-
-| [@ResourceTest](@ResourceTest.md) || Fires when the resource is being considered for spawning.
-|}
+| **Name** | **Description** |
+| - |
+| [[@ResourceFound]] | Fires when the resource is spawned. |
+| - |
+| [[@ResourceGather]] | Fires when you are going to gather a resource. |
+| - |
+| [[@ResourceTest]] | Fires when the resource is being considered for spawning. |
 
 ## Examples
 ```
@@ -51,5 +47,5 @@ REAP=i_fish_big_1  // the resource item
 REGEN=60*60*10     // decays after 10 hours
 ```
 
-[Category: Reference Compendium](Category:_Reference_Compendium.md)
-[Category: Objects](Category:_Objects.md)
+[[Category:_Reference_Compendium]]
+[[Category:_Objects]]
