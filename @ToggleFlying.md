@@ -1,0 +1,38 @@
+# @ToggleFlying
+
+## Description
+This trigger fires when a Gargoyle player is about to fly, or to land.
+
+
+Fires on:
+* [Characters](Characters.md)
+
+
+## References
+The following object references are explicitly available for this trigger:
+
+{| border="1" cellspacing="4" cellpadding="4"
+| **Name** || **Description**
+|-
+| [I](I.md) || The [character](Characters.md) performing the action.
+|-
+| [SRC](SRC.md) || The [character](Characters.md) performing the action.
+|}
+
+
+## Arguments
+The are no arguments for this trigger.
+
+
+## Return Values
+The following return values are explicitly defined for this trigger:
+
+{| border="1" cellspacing="4" cellpadding="4"
+| **Return Value** || **Description**
+|-
+| 1 || Prevents the gargoyle to proceed with the action.
+|}
+
+
+[Category: Reference Compendium](Category:_Reference_Compendium.md)
+[Category: Triggers](Category:_Triggers.md)

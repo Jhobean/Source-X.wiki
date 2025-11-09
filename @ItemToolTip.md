@@ -1,0 +1,41 @@
+# @ItemToolTip
+
+## Description
+This trigger fires when a client requests old-style tooltips for an item.
+
+
+Fires on:
+* [Clients](Characters#Clients.md)
+
+
+## References
+The following object references are explicitly available for this trigger:
+
+{| border="1" cellspacing="4" cellpadding="4"
+| **Name** || **Description**
+|-
+| [ACT](ACT.md) || The [item](Items.md) whose tooltip is being requested.
+|-
+| [I](I.md) || The [client](Characters#Clients.md) requesting the tooltip.
+|}
+
+
+## Arguments
+The following arguments are set for this trigger. If an argument is marked as "In" then a value will be passed in to the trigger, if an argument is marked as "Out" then it can be set to a value to affect Sphere's behaviour:
+
+
+*No arguments are set for this trigger.*
+
+
+## Return Values
+The following return values are explicitly defined for this trigger:
+
+{| border="1" cellspacing="4" cellpadding="4"
+| **Return Value** || **Description**
+|-
+| 1 || Prevents the tooltip from being shown.
+|}
+
+
+[Category: Reference Compendium](Category:_Reference_Compendium.md)
+[Category: Triggers](Category:_Triggers.md)
